@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://wiillli.github.io/WAS/sitemap.txt
